@@ -1,39 +1,25 @@
-### <bold>Hi there, I'm Kenny Hoang.</bold> 👋
+👋 About Me
 
-###### My interest for coding took off in high school when I took an 'Introduction to Programming' course. I programmed Lego robots to dance and using the 'Alice Software' to animate 3D models to do a music video reenactment of Michael Jackson's Thriller.
+"The function of good software is to make the complex appear simple." — Grady Booch
 
-###### I have worked in a high-paced environment of the fast-food industry, 4+ years at McDonald's. Fast-food industries are highly notorious for their high turnover rates because they're a high performing environment in both mentally and physically. But not me, I persevered, and through that perseverance, I take those traits into coding.
+That line has stuck with me since I wrote my first program. My curiosity for how things work grew from years of problem-solving in video games, and it naturally evolved into a passion for distributed systems, real-time pipelines, and the quiet satisfaction of watching a service process 100K+ events per minute without breaking a sweat.
 
-###### McDonald's has embodied in me the skills: communication, customer-focused, multitasking, and team mentality. After obtaining a B.S. degree in Computer Science, I jumped straight into a specialization boot camp at Springboard. At Springboard, I have learned the latest technologies used in Full-Stack Development with real-world applications consisting of frontend and backend development, Python, Flask, SQL, Node and Express, React, and Redux along with other tools. I have both the computer science theories and the practical software engineering skills.
+I am a Software Engineer with 4+ years building the backend infrastructure that revenue-critical products depend on. My work lives at the intersection of performance, reliability, and scale, and I have learned that the most important problems are rarely the glamorous ones. They are the invisible edge cases, the retry loops that spiral, the tracking pipelines that quietly break and cost the business millions before anyone notices.
 
-###### Technologies I do not know, I do know that I have the ability to learn and adapt to be successful anywhere due to having a growth mindset. In both of my studies, I have traits of being determined, persistent, achieving time and priority management while working a part-time job to meet objectives. I am teachable with an attitude to learn quickly in execution. </code>
+🚀 Highlights
 
-You can see my live-demo projects @ [portfolio site](https://kennyhoang-cs.github.io/Portfolio-Website/).
+At Gartner, I stepped into a conversion tracking system that was losing visibility into revenue because of browser-side limitations. Here is what I delivered:
 
-Recommended Projects to look at @ pinned section:
-<ul>
-  <li>MCD-OTS-Frontend</li>
-  <li>Anime-Platform</li>
-  <li>React-Jobly-FrontEnd</li>
-  <li>Connect4</li>
-</ul>
+📈 Restored 99% of reported revenue within the first month by delivering a Facebook Conversions API integration in Golang
+⚡ Rebuilt the entire conversion funnel from JavaScript to Golang, lifting throughput 250% and cutting p95 latency from 450ms to 120ms
+💰 Fixed AWS Step Function edge cases that were quietly inflating infrastructure costs by 15%
+🧑‍🏫 Improved release speed by 20% while mentoring junior engineers so the team could move faster without me being the bottleneck
+🎮 For Fun
 
-My top two: 
-<ul>
-  <li>MCD-OTS-Frontend</li>
-  <li>Anime-Platform</li>
-</ul>
-<!--
-**KennyHoang-CS/KennyHoang-CS** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Outside of work, I independently built a browser-playable 2D bullet hell game in Go from scratch — collision detection, real-time rendering, and game logic included. It is my favourite way to stay sharp and remind myself that engineering is just problem-solving with a keyboard.
 
-Here are some ideas to get you started:
+📫 Let's Talk
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+If you are building something that needs to be fast, reliable, and built to last, I would love to talk.
+
+Reach me at kennyhoangcs@gmail.com
