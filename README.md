@@ -10,8 +10,7 @@ I am a Software Engineer with 4+ years building the backend infrastructure that 
 
 At Gartner, I stepped into a conversion tracking system that was losing visibility into revenue because of browser-side limitations. Here is what I delivered:
 
-📈 Restored 99% of reported revenue within the first month by delivering a Facebook Conversions API integration in Golang
-⚡ Rebuilt the entire conversion funnel from JavaScript to Golang, lifting throughput 250% and cutting p95 latency from 450ms to 120ms
+⚡ Rebuilt the entire conversion funnel from JavaScript to Golang, lifting throughput by x2.5 and cutting p95 latency from 450ms to 120ms
 💰 Fixed AWS Step Function edge cases that were quietly inflating infrastructure costs by 15%
 🧑‍🏫 Improved release speed by 20% while mentoring junior engineers so the team could move faster without me being the bottleneck
 🎮 For Fun
